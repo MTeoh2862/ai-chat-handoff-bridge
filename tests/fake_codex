@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+import json,sys
+a=sys.argv[1:]
+assert a[:5]==['exec','--sandbox','read-only','--json','resume']
+assert a[6]=='-' and 'Sample read-only review' in sys.stdin.read()
+for e in [{'type':'thread.started','thread_id':a[5]},{'type':'turn.started'},{'type':'item.completed','item':{'type':'agent_message','text':'Mock Codex: validated the example handoff.'}},{'type':'turn.completed'}]:
+ print(json.dumps(e))
