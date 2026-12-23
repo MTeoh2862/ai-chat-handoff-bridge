@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+inbox*.json
+inbox*.json.lock
+Project-Bridge-Handoffs*.json
+.DS_Store
+Thumbs.db
